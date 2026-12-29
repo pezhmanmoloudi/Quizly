@@ -1,5 +1,12 @@
 ---
 de:
+  api:
+    errors:
+      unauthorized: "Melde dich an, um fortzufahren."
+      not_found: "Dieses Element wurde nicht gefunden."
+      locked: "Dieses Deck ist passwortgeschützt. Gib das Passwort ein, um fortzufahren."
+      out_of_sync: "Diese Antwort wurde bereits gespeichert. Dein Quiz wurde synchronisiert."
+      bad_request: "Erforderliche Angaben fehlen."
   nav:
     home: Startseite
     explore: Entdecken

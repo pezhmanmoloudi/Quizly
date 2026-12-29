@@ -1,5 +1,12 @@
 ---
 en:
+  api:
+    errors:
+      unauthorized: "Sign in to continue."
+      not_found: "This item could not be found."
+      locked: "This deck is password-protected. Enter its password to continue."
+      out_of_sync: "This answer was already recorded. Your quiz has been synced."
+      bad_request: "Some required information is missing."
   nav:
     home: Home
     explore: Explore

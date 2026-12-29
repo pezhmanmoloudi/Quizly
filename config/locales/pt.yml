@@ -1,5 +1,12 @@
 ---
 pt:
+  api:
+    errors:
+      unauthorized: "Entre para continuar."
+      not_found: "Este item não foi encontrado."
+      locked: "Este baralho é protegido por senha. Digite a senha para continuar."
+      out_of_sync: "Esta resposta já foi registrada. Seu teste foi sincronizado."
+      bad_request: "Faltam informações obrigatórias."
   nav:
     home: Início
     explore: Explorar

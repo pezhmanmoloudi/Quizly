@@ -1,5 +1,12 @@
 ---
 tr:
+  api:
+    errors:
+      unauthorized: "Devam etmek için giriş yapın."
+      not_found: "Bu öğe bulunamadı."
+      locked: "Bu deste parolayla korunuyor. Devam etmek için parolasını girin."
+      out_of_sync: "Bu yanıt zaten kaydedildi. Testiniz eşitlendi."
+      bad_request: "Bazı gerekli bilgiler eksik."
   nav:
     home: Ana Sayfa
     explore: Keşfet

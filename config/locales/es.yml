@@ -1,5 +1,12 @@
 ---
 es:
+  api:
+    errors:
+      unauthorized: "Inicia sesión para continuar."
+      not_found: "No se pudo encontrar este elemento."
+      locked: "Este mazo está protegido con contraseña. Introduce su contraseña para continuar."
+      out_of_sync: "Esta respuesta ya se registró. Tu prueba se ha sincronizado."
+      bad_request: "Falta información obligatoria."
   nav:
     home: Inicio
     explore: Explorar

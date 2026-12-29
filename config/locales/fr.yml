@@ -1,5 +1,12 @@
 ---
 fr:
+  api:
+    errors:
+      unauthorized: "Connectez-vous pour continuer."
+      not_found: "Cet élément est introuvable."
+      locked: "Ce paquet est protégé par un mot de passe. Saisissez-le pour continuer."
+      out_of_sync: "Cette réponse a déjà été enregistrée. Votre quiz a été synchronisé."
+      bad_request: "Des informations obligatoires sont manquantes."
   nav:
     home: Accueil
     explore: Explorer

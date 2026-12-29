@@ -104,6 +104,20 @@ Rails.application.routes.draw do
     end
   end
 
+  namespace :api, defaults: { format: :json } do
+    namespace :v1 do
+      resource  :session,      only: [ :create, :destroy ]
+      resource  :registration, only: [ :create ]
+      resource  :me,           only: [ :show ], controller: "me"
+      resources :decks, only: [ :index, :show ] do
+        resources :test_sessions, only: [ :create ]
+      end
+      resources :test_sessions, only: [ :show ] do
+        resources :answers, only: [ :create ]
+      end
+    end
+  end
+
   root "home#index"
 
   mount LetterOpenerWeb::Engine, at: "/letter_opener" if Rails.env.development?
